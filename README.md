@@ -18,7 +18,7 @@ My focus is the part AI does not take off your hands: understanding the code, ju
 
 **Elsewhere**
 
-[ASE Academy](https://ase.academy) · [majcon.de](https://www.majcon.de) · [DamirMajer.com](https://www.damirmajer.com) · [LinkedIn](https://www.linkedin.com/in/damir-majer)
+[damirmajer.com](https://damirmajer.com) · [ASE Academy](https://ase.academy) · [majcon.de](https://www.majcon.de) · [LinkedIn](https://www.linkedin.com/in/damir-majer)
 
 Good · Clean · CRAFTed
 
